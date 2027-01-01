@@ -146,6 +146,30 @@
       pointer-events: none;
       z-index: 50;
     }
+
+    /* Fireworks canvas overlay */
+    .btn-fireworks {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 12px 20px;
+      border: 0;
+      border-radius: 999px;
+      background: linear-gradient(135deg, #0A2E5C, #1E75B8);
+      color: #ffffff;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    #fireworks-canvas {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: 9999;
+    }
+
   </style>
 </head>
 <body class="font-sans antialiased text-flow-ink selection:bg-flow-ice selection:text-flow-deep">
@@ -366,7 +390,7 @@
               type="button"
               class="inline-flex items-center gap-2 px-6 py-3.5 rounded-full bg-flow-gold hover:bg-amber-400 active:scale-95 text-flow-deep font-display font-extrabold text-sm sm:text-base shadow-lg shadow-amber-900/25 transition-all cursor-pointer"
             >
-              🎉 Tap to Celebrate B2!
+              🎉 Tap to Celebrate!
             </button>
             <span class="font-hand text-2xl text-flow-ice/90">Go ahead, press it!</span>
           </div>
@@ -547,7 +571,7 @@
               <span id="secret-note-arrow">↓</span>
             </button>
             <p id="secret-note-content" class="hidden mt-3 text-sm text-flow-ink leading-relaxed bg-white/70 rounded-xl p-4 border border-amber-200/70">
-              Teaching you this year has genuinely been a highlight for me. Watching your confidence click into place reminds me why I love being a teacher. Never forget how rare your dedication is — I’m rooting for your C1 next year!
+              Teaching you this year has genuinely been awesome. Watching your comprehension develop so far reminds me why I love being a teacher. Never forget how rare your dedication is. I’m rooting for your C2 this year!
             </p>
           </div>
         </div>
@@ -563,58 +587,66 @@
           <div class="flex gap-3.5 p-4 rounded-2xl bg-flow-bg border border-flow-ice">
             <span class="text-xl flex-shrink-0">🎯</span>
             <p class="text-sm text-flow-ink leading-relaxed">
-              <strong class="text-flow-deep">Keep the rhythm:</strong> More consistent attendance will accelerate your progress even more.
+              <strong class="text-flow-deep">Keep the rhythm:</strong> Your consistent attendance will sustain your progress even more.
             </p>
           </div>
 
           <div class="flex gap-3.5 p-4 rounded-2xl bg-flow-bg border border-flow-ice">
-            <span class="text-xl flex-shrink-0">✨</span>
+            <span class="text-xl flex-shrink-0">⭐</span>
             <p class="text-sm text-flow-ink leading-relaxed">
-              <strong class="text-flow-deep">Quick reviews:</strong> Reviewing daily words will reduce hesitation when speaking.
+              <strong class="text-flow-deep">Quick reviews:</strong> Reviewing daily words will keep your vocabulary growing.
             </p>
           </div>
 
           <div class="flex gap-3.5 p-4 rounded-2xl bg-flow-bg border border-flow-ice">
             <span class="text-xl flex-shrink-0">🎧</span>
             <p class="text-sm text-flow-ink leading-relaxed">
-              <strong class="text-flow-deep">Live in English:</strong> Using English outside class (music, anime, games, thoughts!) will build confidence faster.
+              <strong class="text-flow-deep">Live in English:</strong> Using English outside class (music, anime, games) will build confidence faster.
             </p>
           </div>
+
+          <div class="flex gap-3.5 p-4 rounded-2xl bg-flow-bg border border-flow-ice">
+            <span class="text-xl flex-shrink-0">💪🏻</span>
+            <p class="text-sm text-flow-ink leading-relaxed">
+              <strong class="text-flow-deep">Don't fear mistakes:</strong> Making mistakes is natural and will help you grow, specially when speaking.
+            </p>
+          </div>
+
         </div>
       </section>
     </div>
 
     <!-- 10. NEXT YEAR'S VISION — ROAD TO C1 -->
     <section class="paper-card rounded-[2rem] p-7 sm:p-10 text-center reveal">
-      <span class="text-xs font-bold uppercase tracking-[0.16em] text-flow-mid">Road to C1</span>
+      <span class="text-xs font-bold uppercase tracking-[0.16em] text-flow-mid">Road to C2</span>
       <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-flow-deep mt-1">Next Year’s Vision</h2>
       <p class="text-flow-muted mt-2">One year from now, you’ll be:</p>
 
       <div class="flex flex-wrap justify-center gap-3 my-6">
         <span class="px-5 py-2 rounded-full bg-flow-ice text-flow-deep font-semibold text-sm border border-flow-sky/40">More fluent</span>
         <span class="px-5 py-2 rounded-full bg-flow-ice text-flow-deep font-semibold text-sm border border-flow-sky/40">More confident</span>
-        <span class="px-5 py-2 rounded-full bg-flow-deep text-white font-semibold text-sm">More yourself in English</span>
+        <span class="px-5 py-2 rounded-full bg-flow-deep text-white font-semibold text-sm">More expressive in English</span>
       </div>
 
       <p class="text-lg font-semibold text-flow-mid max-w-xl mx-auto mb-8">
-        You are on track to becoming our first student to achieve C1 next year!
+        You are on track to becoming the first student on C2 this year!
       </p>
 
       <div class="polaroid max-w-lg mx-auto -rotate-1">
         <div class="tape"></div>
-        <div class="aspect-[16/9] w-full overflow-hidden rounded-sm bg-flow-ice">
+        <div class="aspect-[16/10] w-full overflow-hidden rounded-sm bg-flow-ice">
           <img
-            src="LEVELC1.jpg"
+            src="cefr-levels-en.jpg"
             alt="Vision board - Level C1"
             class="w-full h-full object-cover"
             onerror="this.onerror=null; this.src='https://placehold.co/800x450/DCEEFB/0A2E5C?text=ROAD+TO+C1+VISION+BOARD';"
           />
         </div>
-        <p class="mt-3 font-hand text-2xl text-flow-deep font-semibold">The first C1 milestone — loading... 🚀</p>
+        <p class="mt-3 font-hand text-2xl text-flow-deep font-semibold">The first C2 milestone, loading... 🚀</p>
       </div>
 
       <p class="font-hand text-3xl sm:text-4xl text-flow-deep mt-10">
-        “You’re not starting over — you’re starting stronger.”
+        “You are starting stronger and building fluency!”
       </p>
     </section>
 
@@ -624,20 +656,26 @@
         <div class="tape" style="width: 110px;"></div>
         <div class="aspect-[16/10] w-full overflow-hidden rounded-sm bg-flow-ice">
           <img
-            src="Xmas-kleiner.jpg"
+            src="ashwin-tanjore-C-URU5FEhZ8-unsplash.jpg"
             alt="Merry Christmas and Happy New Year"
             class="w-full h-full object-cover"
             onerror="this.onerror=null; this.src='https://placehold.co/960x600/0A2E5C/FFFFFF?text=Merry+Christmas+%26+Happy+New+Year!';"
           />
         </div>
         <figcaption class="mt-4 text-center">
-          <p class="font-hand text-3xl text-flow-deep font-semibold">Merry Christmas &amp; Happy New Year! 🎄✨</p>
-          <p class="text-sm text-flow-muted mt-1">Here’s to an unforgettable year ahead, Gabriel.</p>
+          <p class="font-hand text-3xl text-flow-deep font-semibold">Happy New Year! 🎆</p>
+          <p class="text-sm text-flow-muted mt-1">Here’s to an unforgettable year ahead!</p>
         </figcaption>
       </div>
     </section>
 
+    <div style="text-align:center; margin-top:24px;">
+      <button id="btn-fireworks" class="btn-fireworks" type="button">Launch Fireworks 🎆</button>
+    </div>
+
   </main>
+
+
 
   <!-- 12. WARM FOOTER -->
   <footer class="border-t border-flow-ice bg-white/70 py-8 px-4 text-center">
@@ -774,5 +812,200 @@
       launchConfetti(1100);
     });
   </script>
+
+  // FIREWORKS FOR EFFECT
+  <canvas id="fireworks-canvas"></canvas>
+  <script>
+    const fireworkAudio = new Audio('fireworks.mp3');
+    fireworkAudio.volume = 0.6;
+
+  (() => {
+    const btn = document.getElementById('btn-fireworks');
+    const canvas = document.getElementById('fireworks-canvas');
+    const ctx = canvas.getContext('2d');
+    const palette = ['#0440DB', '#6EC1E4', '#0440DB', '#FFFFFF'];
+
+    let rockets = [];
+    let sparks = [];
+    let rafId = null;
+    let audioCtx = null;
+
+    function resize() {
+      canvas.width = window.innerWidth;
+      canvas.height = window.innerHeight;
+    }
+
+    // 1. Synthesized firework boom + crackle (no audio files required)
+    function playBoom() {
+
+      if (!audioCtx) audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+      if (audioCtx.state === 'suspended') audioCtx.resume();
+      const now = audioCtx.currentTime;
+
+      // Deep punchy thump
+      const osc = audioCtx.createOscillator();
+      const oscGain = audioCtx.createGain();
+      osc.type = 'sine';
+      osc.frequency.setValueAtTime(140, now);
+      osc.frequency.exponentialRampToValueAtTime(32, now + 0.35);
+      oscGain.gain.setValueAtTime(0.45, now);
+      oscGain.gain.exponentialRampToValueAtTime(0.001, now + 0.4);
+      osc.connect(oscGain).connect(audioCtx.destination);
+      osc.start(now);
+      osc.stop(now + 0.42);
+
+      // Filtered noise crackle
+      const bufferSize = audioCtx.sampleRate * 0.6;
+      const buffer = audioCtx.createBuffer(1, bufferSize, audioCtx.sampleRate);
+      const data = buffer.getChannelData(0);
+      for (let i = 0; i < bufferSize; i++) {
+        data[i] = (Math.random() * 2 - 1) * Math.exp(-i / (audioCtx.sampleRate * 0.14));
+      }
+      const noise = audioCtx.createBufferSource();
+      noise.buffer = buffer;
+
+      const filter = audioCtx.createBiquadFilter();
+      filter.type = 'bandpass';
+      filter.frequency.setValueAtTime(900, now);
+      filter.Q.value = 0.7;
+
+      const noiseGain = audioCtx.createGain();
+      noiseGain.gain.setValueAtTime(0.35, now);
+      noiseGain.gain.exponentialRampToValueAtTime(0.001, now + 0.6);
+
+      noise.connect(filter).connect(noiseGain).connect(audioCtx.destination);
+      noise.start(now);
+    }
+
+    // 2. Bigger, brighter explosion
+    function explode(x, y) {
+      playBoom();
+      const baseColor = palette[Math.floor(Math.random() * palette.length)];
+      const count = 1130; // almost double the sparks
+
+      for (let i = 0; i < count; i++) {
+        const angle = (Math.PI * 2 * i) / count + (Math.random() - 0.5) * 0.18;
+        const speed = 3 + Math.random() * 9.5; // wider blast radius
+        const color = Math.random() > 0.25 ? baseColor : '#FFFFFF';
+        sparks.push({
+          x, y, px: x, py: y,
+          vx: Math.cos(angle) * speed,
+          vy: Math.sin(angle) * speed,
+          alpha: 1,
+          decay: 0.009 + Math.random() * 0.01,
+          width: 2.2 + Math.random() * 2.5,
+          color
+        });
+      }
+    }
+
+    // 3. Launch a rising rocket toward a target height
+    function launchRocket(startX, startY, targetX, targetY) {
+      rockets.push({
+        x: startX,
+        y: startY,
+        vx: (targetX - startX) / 28,
+        vy: (targetY - startY) / 28,
+        life: 32,
+        color: '#FFFFFF'
+      });
+      if (!rafId) loop();
+    }
+
+    function loop() {
+      // Fade previous frame slightly instead of hard-clearing (creates smooth trails)
+      ctx.globalCompositeOperation = 'destination-out';
+      ctx.fillStyle = 'rgba(0, 0, 0, 0.2)';
+      ctx.fillRect(0, 0, canvas.width, canvas.height);
+
+      ctx.globalCompositeOperation = 'lighter';
+
+      // Draw rising rockets
+      rockets.forEach((r) => {
+        ctx.save();
+        ctx.fillStyle = r.color;
+        ctx.shadowColor = '#6EC1E4';
+        ctx.shadowBlur = 0;
+        ctx.beginPath();
+        ctx.arc(r.x, r.y, 3, 0, Math.PI * 2);
+        ctx.fill();
+        ctx.restore();
+
+        r.x += r.vx;
+        r.y += r.vy;
+        r.life--;
+        if (r.life <= 0) explode(r.x, r.y);
+      });
+      rockets = rockets.filter((r) => r.life > 0);
+
+      // Draw glowing explosion sparks
+      sparks.forEach((s) => {
+        s.px = s.x;
+        s.py = s.y;
+        s.vx *= 0.965;
+        s.vy = s.vy * 0.965 + 0.14;
+        s.x += s.vx;
+        s.y += s.vy;
+        s.alpha -= s.decay;
+
+        if (s.alpha <= 0) return;
+        ctx.save();
+        ctx.globalAlpha = Math.max(0, s.alpha);
+        ctx.strokeStyle = s.color;
+        ctx.shadowColor = s.color;
+        ctx.shadowBlur = 0;
+        ctx.lineWidth = s.width;
+        ctx.lineCap = 'round';
+        ctx.beginPath();
+        ctx.moveTo(s.px, s.py);
+        ctx.lineTo(s.x, s.y);
+        ctx.stroke();
+        ctx.restore();
+      });
+
+      ctx.globalCompositeOperation = 'source-over';
+      sparks = sparks.filter((s) => s.alpha > 0);
+
+      if (rockets.length || sparks.length) {
+        rafId = requestAnimationFrame(loop);
+      } else {
+        ctx.clearRect(0, 0, canvas.width, canvas.height);
+        rafId = null;
+      }
+    }
+
+    window.addEventListener('resize', resize);
+    resize();
+
+    function launchSalvo(originX, originY, total = 7, spacingMs = 550) {
+      const clip = fireworkAudio.cloneNode();
+      clip.volume = 0.6;
+      clip.play().catch(() => {});
+      const w = window.innerWidth;
+      const h = window.innerHeight;
+      let elapsed = 0;
+
+      for (let i = 0; i < total; i++) {
+        const delay = elapsed;
+        elapsed += spacingMs + (Math.random() * 240 - 120); // ~430–670ms apart
+
+        setTimeout(() => {
+          const targetX = w * (0.12 + Math.random() * 0.76);
+          const targetY = h * (0.14 + Math.random() * 0.32);
+          launchRocket(originX, originY, targetX, targetY);
+        }, delay);
+      }
+    }
+
+    btn.addEventListener('click', () => {
+      const r = btn.getBoundingClientRect();
+      const originX = r.left + r.width / 2;
+      const originY = r.top + r.height / 2;
+
+      launchSalvo(originX, originY, 7, 590);
+    });
+  })();
+</script>
+
 </body>
 </html>
